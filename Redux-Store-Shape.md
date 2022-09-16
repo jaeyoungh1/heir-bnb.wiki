@@ -1,5 +1,5 @@
 ```json 
-{
+
 store = {
   session: {},
   spots: {
@@ -71,5 +71,5 @@ store = {
     },
   },
 };
-}
+
     ```
