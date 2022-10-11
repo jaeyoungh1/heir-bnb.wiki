@@ -1,7 +1,6 @@
 ## Redux Store Shape
 
-```json 
-
+```
 store = {
   session: {},
   spots: {
@@ -73,5 +72,4 @@ store = {
     },
   },
 };
-
-    ```
+```
